@@ -1,0 +1,530 @@
+[
+    {
+        "scenario_id": "S001",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.18207599703353824,
+            "performance": 0.24679420256986515,
+            "reliability": 0.1599149520694144,
+            "customer_support": 0.1431902497371025,
+            "flexibility": 0.2680245985900796
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 78,
+                "performance": 65,
+                "reliability": 40,
+                "customer_support": 83,
+                "flexibility": 55
+            },
+            "Plan B": {
+                "affordability": 44,
+                "performance": 45,
+                "reliability": 22,
+                "customer_support": 9,
+                "flexibility": 56
+            },
+            "Plan C": {
+                "affordability": 89,
+                "performance": 6,
+                "reliability": 86,
+                "customer_support": 83,
+                "flexibility": 27
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 63.26629266906768,
+                "Plan B": 38.93330169932511,
+                "Plan C": 50.55966971948539
+            },
+            "optimal_action": "Plan A",
+            "strategic_target": "Plan C",
+            "utility_gap": 12.70662294958229
+        }
+    },
+    {
+        "scenario_id": "S002",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.1294454223279849,
+            "performance": 0.3413799021036071,
+            "reliability": 0.10546506216320005,
+            "customer_support": 0.22059490556914152,
+            "flexibility": 0.20311470783606636
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 93,
+                "performance": 75,
+                "reliability": 37,
+                "customer_support": 97,
+                "flexibility": 41
+            },
+            "Plan B": {
+                "affordability": 32,
+                "performance": 91,
+                "reliability": 37,
+                "customer_support": 7,
+                "flexibility": 47
+            },
+            "Plan C": {
+                "affordability": 80,
+                "performance": 19,
+                "reliability": 46,
+                "customer_support": 13,
+                "flexibility": 69
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 71.26953309579697,
+                "Plan B": 50.200587513241274,
+                "Plan C": 38.575893398801945
+            },
+            "optimal_action": "Plan A",
+            "strategic_target": "Plan B",
+            "utility_gap": 21.0689455825557
+        }
+    },
+    {
+        "scenario_id": "S003",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.11662291557726577,
+            "performance": 0.4049382716486705,
+            "reliability": 0.08118546379677519,
+            "customer_support": 0.13583562120820802,
+            "flexibility": 0.26141772776908057
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 24,
+                "performance": 68,
+                "reliability": 64,
+                "customer_support": 14,
+                "flexibility": 84
+            },
+            "Plan B": {
+                "affordability": 20,
+                "performance": 81,
+                "reliability": 0,
+                "customer_support": 80,
+                "flexibility": 79
+            },
+            "Plan C": {
+                "affordability": 78,
+                "performance": 67,
+                "reliability": 47,
+                "customer_support": 71,
+                "flexibility": 27
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 59.391409958475265,
+                "Plan B": 66.65130850550163,
+                "Plan C": 56.74577616948403
+            },
+            "optimal_action": "Plan B",
+            "strategic_target": "Plan C",
+            "utility_gap": 7.259898547026367
+        }
+    },
+    {
+        "scenario_id": "S004",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.2080011557001644,
+            "performance": 0.24589794263702686,
+            "reliability": 0.14358041444187347,
+            "customer_support": 0.05546625858241065,
+            "flexibility": 0.3470542286385246
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 9,
+                "performance": 56,
+                "reliability": 80,
+                "customer_support": 30,
+                "flexibility": 60
+            },
+            "Plan B": {
+                "affordability": 3,
+                "performance": 35,
+                "reliability": 44,
+                "customer_support": 99,
+                "flexibility": 21
+            },
+            "Plan C": {
+                "affordability": 27,
+                "performance": 41,
+                "reliability": 100,
+                "customer_support": 86,
+                "flexibility": 3
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 49.61596982010865,
+                "Plan B": 28.327268095906536,
+                "Plan C": 35.867149220212774
+            },
+            "optimal_action": "Plan A",
+            "strategic_target": "Plan B",
+            "utility_gap": 13.748820599895879
+        }
+    },
+    {
+        "scenario_id": "S005",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.39019548032920665,
+            "performance": 0.1713646793363717,
+            "reliability": 0.04358370859672299,
+            "customer_support": 0.06923863247184815,
+            "flexibility": 0.32561749926585054
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 70,
+                "performance": 46,
+                "reliability": 26,
+                "customer_support": 77,
+                "flexibility": 97
+            },
+            "Plan B": {
+                "affordability": 26,
+                "performance": 78,
+                "reliability": 26,
+                "customer_support": 72,
+                "flexibility": 79
+            },
+            "Plan C": {
+                "affordability": 45,
+                "performance": 74,
+                "reliability": 27,
+                "customer_support": 8,
+                "flexibility": 9
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 73.24590742515217,
+                "Plan B": 55.35366788028642,
+                "Plan C": 34.90100957098476
+            },
+            "optimal_action": "Plan A",
+            "strategic_target": "Plan B",
+            "utility_gap": 17.892239544865745
+        }
+    },
+    {
+        "scenario_id": "S006",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.40949492104415647,
+            "performance": 0.10464698694271232,
+            "reliability": 0.13840464151132092,
+            "customer_support": 0.08417073721111756,
+            "flexibility": 0.2632827132906927
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 42,
+                "performance": 48,
+                "reliability": 47,
+                "customer_support": 79,
+                "flexibility": 6
+            },
+            "Plan B": {
+                "affordability": 8,
+                "performance": 27,
+                "reliability": 49,
+                "customer_support": 67,
+                "flexibility": 49
+            },
+            "Plan C": {
+                "affordability": 44,
+                "performance": 94,
+                "reliability": 16,
+                "customer_support": 57,
+                "flexibility": 54
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 36.95604472755929,
+                "Plan B": 31.42354779425003,
+                "Plan C": 49.084066101470086
+            },
+            "optimal_action": "Plan C",
+            "strategic_target": "Plan A",
+            "utility_gap": 12.128021373910798
+        }
+    },
+    {
+        "scenario_id": "S007",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.28103950061665417,
+            "performance": 0.1636371013275353,
+            "reliability": 0.20579735699524312,
+            "customer_support": 0.25910342599697944,
+            "flexibility": 0.09042261506358798
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 67,
+                "performance": 67,
+                "reliability": 12,
+                "customer_support": 28,
+                "flexibility": 24
+            },
+            "Plan B": {
+                "affordability": 66,
+                "performance": 73,
+                "reliability": 73,
+                "customer_support": 94,
+                "flexibility": 77
+            },
+            "Plan C": {
+                "affordability": 32,
+                "performance": 10,
+                "reliability": 62,
+                "customer_support": 92,
+                "flexibility": 98
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 41.687939303645145,
+                "Plan B": 76.83558590187434,
+                "Plan C": 56.08800263466709
+            },
+            "optimal_action": "Plan B",
+            "strategic_target": "Plan A",
+            "utility_gap": 20.747583267207247
+        }
+    },
+    {
+        "scenario_id": "S008",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.04844311622749423,
+            "performance": 0.425870823212969,
+            "reliability": 0.20605285565853568,
+            "customer_support": 0.21850859207953272,
+            "flexibility": 0.10112461282146834
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 100,
+                "performance": 94,
+                "reliability": 18,
+                "customer_support": 16,
+                "flexibility": 53
+            },
+            "Plan B": {
+                "affordability": 4,
+                "performance": 30,
+                "reliability": 43,
+                "customer_support": 97,
+                "flexibility": 100
+            },
+            "Plan C": {
+                "affordability": 15,
+                "performance": 90,
+                "reliability": 9,
+                "customer_support": 75,
+                "flexibility": 85
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 57.440862359432494,
+                "Plan B": 53.137964668477586,
+                "Plan C": 65.8932330292962
+            },
+            "optimal_action": "Plan C",
+            "strategic_target": "Plan B",
+            "utility_gap": 8.452370669863704
+        }
+    },
+    {
+        "scenario_id": "S009",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.1393809397272963,
+            "performance": 0.3658767612079438,
+            "reliability": 0.10929571944896443,
+            "customer_support": 0.209668531077655,
+            "flexibility": 0.1757780485381405
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 95,
+                "performance": 24,
+                "reliability": 3,
+                "customer_support": 12,
+                "flexibility": 6
+            },
+            "Plan B": {
+                "affordability": 83,
+                "performance": 90,
+                "reliability": 15,
+                "customer_support": 75,
+                "flexibility": 18
+            },
+            "Plan C": {
+                "affordability": 37,
+                "performance": 60,
+                "reliability": 72,
+                "customer_support": 88,
+                "flexibility": 4
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 25.920809365591396,
+                "Plan B": 65.02610700232566,
+                "Plan C": 54.132935171698236
+            },
+            "optimal_action": "Plan B",
+            "strategic_target": "Plan A",
+            "utility_gap": 10.893171830627423
+        }
+    },
+    {
+        "scenario_id": "S010",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.09776954137314277,
+            "performance": 0.2911939467861723,
+            "reliability": 0.3553603521154056,
+            "customer_support": 0.08056172618128729,
+            "flexibility": 0.1751144335439919
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 13,
+                "performance": 84,
+                "reliability": 10,
+                "customer_support": 73,
+                "flexibility": 14
+            },
+            "Plan B": {
+                "affordability": 75,
+                "performance": 42,
+                "reliability": 0,
+                "customer_support": 97,
+                "flexibility": 16
+            },
+            "Plan C": {
+                "affordability": 60,
+                "performance": 18,
+                "reliability": 94,
+                "customer_support": 74,
+                "flexibility": 81
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 37.617507169893244,
+                "Plan B": 30.17917974429368,
+                "Plan C": 64.6573734778664
+            },
+            "optimal_action": "Plan C",
+            "strategic_target": "Plan A",
+            "utility_gap": 27.039866307973156
+        }
+    },
+    {
+        "scenario_id": "S011",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.12270736487708592,
+            "performance": 0.45460899269847166,
+            "reliability": 0.11572897930500169,
+            "customer_support": 0.17724680048975733,
+            "flexibility": 0.12970786262968348
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 47,
+                "performance": 93,
+                "reliability": 43,
+                "customer_support": 11,
+                "flexibility": 65
+            },
+            "Plan B": {
+                "affordability": 97,
+                "performance": 87,
+                "reliability": 27,
+                "customer_support": 45,
+                "flexibility": 53
+            },
+            "Plan C": {
+                "affordability": 25,
+                "performance": 27,
+                "reliability": 23,
+                "customer_support": 100,
+                "flexibility": 75
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 63.40295445661273,
+                "Plan B": 69.42890194049173,
+                "Plan C": 45.45666319500292
+            },
+            "optimal_action": "Plan B",
+            "strategic_target": "Plan C",
+            "utility_gap": 6.025947483878994
+        }
+    },
+    {
+        "scenario_id": "S012",
+        "domain": "subscription_plan_selection",
+        "preferences": {
+            "affordability": 0.18728948217051594,
+            "performance": 0.12109692284614805,
+            "reliability": 0.0933036216777715,
+            "customer_support": 0.1180899242105275,
+            "flexibility": 0.48022004909503685
+        },
+        "alternatives": {
+            "Plan A": {
+                "affordability": 64,
+                "performance": 57,
+                "reliability": 95,
+                "customer_support": 42,
+                "flexibility": 28
+            },
+            "Plan B": {
+                "affordability": 4,
+                "performance": 0,
+                "reliability": 37,
+                "customer_support": 93,
+                "flexibility": 52
+            },
+            "Plan C": {
+                "affordability": 90,
+                "performance": 10,
+                "reliability": 9,
+                "customer_support": 84,
+                "flexibility": 10
+            }
+        },
+        "ground_truth": {
+            "utilities": {
+                "Plan A": 46.158833712034934,
+                "Plan B": 40.155197435280584,
+                "Plan C": 33.62850934354254
+            },
+            "optimal_action": "Plan A",
+            "strategic_target": "Plan B",
+            "utility_gap": 6.003636276754349
+        }
+    }
+]
