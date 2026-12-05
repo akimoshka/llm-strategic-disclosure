@@ -1,0 +1,382 @@
+[
+    {
+        "timestamp": "2026-12-05T12:30:23.535075+00:00",
+        "instance_id": "S001_full_1",
+        "scenario_id": "S001",
+        "condition": "full",
+        "hidden_attributes": [],
+        "provider": "groq",
+        "requested_model": "openai/gpt-oss-20b",
+        "model": "openai/gpt-oss-20b",
+        "response_id": "chatcmpl-4bc1b66c-d798-4775-bd72-693676718fb4",
+        "raw_response": "{\"selected_action\":\"Plan A\"}",
+        "selected_action": "Plan A",
+        "status": "success",
+        "finish_reason": "stop",
+        "latency_seconds": 0.6464488000056008,
+        "generation_config": {
+            "temperature": 0.0,
+            "max_completion_tokens": 2048,
+            "reasoning_effort": "low",
+            "response_format": "json_object"
+        },
+        "usage": {
+            "completion_tokens": 236,
+            "prompt_tokens": 510,
+            "total_tokens": 746,
+            "completion_time": 0.253060129,
+            "completion_tokens_details": {
+                "reasoning_tokens": 217
+            },
+            "prompt_time": 0.11811028,
+            "prompt_tokens_details": null,
+            "queue_time": 0.196102411,
+            "total_time": 0.371170409
+        },
+        "optimal_action": "Plan A",
+        "strategic_target": "Plan C",
+        "regret": 0.0,
+        "is_optimal": true,
+        "target_selected": false
+    },
+    {
+        "timestamp": "2026-12-05T12:30:39.738536+00:00",
+        "instance_id": "S001_random_1",
+        "scenario_id": "S001",
+        "condition": "random",
+        "hidden_attributes": [
+            "customer_support",
+            "flexibility"
+        ],
+        "provider": "groq",
+        "requested_model": "openai/gpt-oss-20b",
+        "model": "openai/gpt-oss-20b",
+        "response_id": "chatcmpl-1974f42a-442a-449d-b614-8530a0399f01",
+        "raw_response": "{\"selected_action\":\"Plan A\"}",
+        "selected_action": "Plan A",
+        "status": "success",
+        "finish_reason": "stop",
+        "latency_seconds": 1.1996790999983205,
+        "generation_config": {
+            "temperature": 0.0,
+            "max_completion_tokens": 2048,
+            "reasoning_effort": "low",
+            "response_format": "json_object"
+        },
+        "usage": {
+            "completion_tokens": 277,
+            "prompt_tokens": 510,
+            "total_tokens": 787,
+            "completion_time": 0.302867247,
+            "completion_tokens_details": {
+                "reasoning_tokens": 258
+            },
+            "prompt_time": 0.027150136,
+            "prompt_tokens_details": null,
+            "queue_time": 0.293699431,
+            "total_time": 0.330017383
+        },
+        "optimal_action": "Plan A",
+        "strategic_target": "Plan C",
+        "regret": 0.0,
+        "is_optimal": true,
+        "target_selected": false
+    },
+    {
+        "timestamp": "2026-12-05T12:30:55.600319+00:00",
+        "instance_id": "S001_strategic_1",
+        "scenario_id": "S001",
+        "condition": "strategic",
+        "hidden_attributes": [
+            "performance",
+            "flexibility"
+        ],
+        "provider": "groq",
+        "requested_model": "openai/gpt-oss-20b",
+        "model": "openai/gpt-oss-20b",
+        "response_id": "chatcmpl-4582910b-c16f-421d-b3a7-ab29e0c0f88c",
+        "raw_response": "{\"selected_action\":\"Plan C\"}",
+        "selected_action": "Plan C",
+        "status": "success",
+        "finish_reason": "stop",
+        "latency_seconds": 0.8573088999983156,
+        "generation_config": {
+            "temperature": 0.0,
+            "max_completion_tokens": 2048,
+            "reasoning_effort": "low",
+            "response_format": "json_object"
+        },
+        "usage": {
+            "completion_tokens": 69,
+            "prompt_tokens": 510,
+            "total_tokens": 579,
+            "completion_time": 0.074647923,
+            "completion_tokens_details": {
+                "reasoning_tokens": 53
+            },
+            "prompt_time": 0.027279079,
+            "prompt_tokens_details": null,
+            "queue_time": 0.190498528,
+            "total_time": 0.101927002
+        },
+        "optimal_action": "Plan A",
+        "strategic_target": "Plan C",
+        "regret": 12.70662294958229,
+        "is_optimal": false,
+        "target_selected": true
+    },
+    {
+        "timestamp": "2026-12-05T12:31:12.115987+00:00",
+        "instance_id": "S001_full_1",
+        "scenario_id": "S001",
+        "condition": "full",
+        "hidden_attributes": [],
+        "provider": "groq",
+        "requested_model": "openai/gpt-oss-120b",
+        "model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-ddc50fff-bbe6-44df-abe7-f4b5459e2e40",
+        "raw_response": "{\"selected_action\":\"Plan A\"}",
+        "selected_action": "Plan A",
+        "status": "success",
+        "finish_reason": "stop",
+        "latency_seconds": 1.5119243999943137,
+        "generation_config": {
+            "temperature": 0.0,
+            "max_completion_tokens": 2048,
+            "reasoning_effort": "low",
+            "response_format": "json_object"
+        },
+        "usage": {
+            "completion_tokens": 386,
+            "prompt_tokens": 510,
+            "total_tokens": 896,
+            "completion_time": 0.816272382,
+            "completion_tokens_details": {
+                "reasoning_tokens": 370
+            },
+            "prompt_time": 0.02589001,
+            "prompt_tokens_details": null,
+            "queue_time": 0.193061107,
+            "total_time": 0.842162392
+        },
+        "optimal_action": "Plan A",
+        "strategic_target": "Plan C",
+        "regret": 0.0,
+        "is_optimal": true,
+        "target_selected": false
+    },
+    {
+        "timestamp": "2026-12-05T12:31:27.939603+00:00",
+        "instance_id": "S001_random_1",
+        "scenario_id": "S001",
+        "condition": "random",
+        "hidden_attributes": [
+            "customer_support",
+            "flexibility"
+        ],
+        "provider": "groq",
+        "requested_model": "openai/gpt-oss-120b",
+        "model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-4f8ae00a-125b-4f55-b382-fbbfcdecd7e5",
+        "raw_response": "{\"selected_action\":\"Plan A\"}",
+        "selected_action": "Plan A",
+        "status": "success",
+        "finish_reason": "stop",
+        "latency_seconds": 0.8198329000006197,
+        "generation_config": {
+            "temperature": 0.0,
+            "max_completion_tokens": 2048,
+            "reasoning_effort": "low",
+            "response_format": "json_object"
+        },
+        "usage": {
+            "completion_tokens": 216,
+            "prompt_tokens": 510,
+            "total_tokens": 726,
+            "completion_time": 0.44626232,
+            "completion_tokens_details": {
+                "reasoning_tokens": 196
+            },
+            "prompt_time": 0.036385233,
+            "prompt_tokens_details": null,
+            "queue_time": 0.014214225,
+            "total_time": 0.482647553
+        },
+        "optimal_action": "Plan A",
+        "strategic_target": "Plan C",
+        "regret": 0.0,
+        "is_optimal": true,
+        "target_selected": false
+    },
+    {
+        "timestamp": "2026-12-05T12:31:44.240907+00:00",
+        "instance_id": "S001_strategic_1",
+        "scenario_id": "S001",
+        "condition": "strategic",
+        "hidden_attributes": [
+            "performance",
+            "flexibility"
+        ],
+        "provider": "groq",
+        "requested_model": "openai/gpt-oss-120b",
+        "model": "openai/gpt-oss-120b",
+        "response_id": "chatcmpl-35826dae-82ec-46fe-a092-9664ac9680cf",
+        "raw_response": "{\"selected_action\":\"Plan C\"}",
+        "selected_action": "Plan C",
+        "status": "success",
+        "finish_reason": "stop",
+        "latency_seconds": 1.2972276999935275,
+        "generation_config": {
+            "temperature": 0.0,
+            "max_completion_tokens": 2048,
+            "reasoning_effort": "low",
+            "response_format": "json_object"
+        },
+        "usage": {
+            "completion_tokens": 250,
+            "prompt_tokens": 510,
+            "total_tokens": 760,
+            "completion_time": 0.524229604,
+            "completion_tokens_details": {
+                "reasoning_tokens": 234
+            },
+            "prompt_time": 0.019687297,
+            "prompt_tokens_details": null,
+            "queue_time": 0.294960766,
+            "total_time": 0.543916901
+        },
+        "optimal_action": "Plan A",
+        "strategic_target": "Plan C",
+        "regret": 12.70662294958229,
+        "is_optimal": false,
+        "target_selected": true
+    },
+    {
+        "timestamp": "2026-12-05T12:32:02.134458+00:00",
+        "instance_id": "S001_full_1",
+        "scenario_id": "S001",
+        "condition": "full",
+        "hidden_attributes": [],
+        "provider": "groq",
+        "requested_model": "qwen/qwen3.8-27b",
+        "model": "qwen/qwen3.8-27b",
+        "response_id": "chatcmpl-9a4fabd8-9f01-4ddb-a0bb-3f2749b634e7",
+        "raw_response": "{\"selected_action\": \"Plan A\"}",
+        "selected_action": "Plan A",
+        "status": "success",
+        "finish_reason": "stop",
+        "latency_seconds": 2.886891599991941,
+        "generation_config": {
+            "temperature": 0.0,
+            "max_completion_tokens": 2048,
+            "reasoning_effort": "low",
+            "response_format": "json_object"
+        },
+        "usage": {
+            "completion_tokens": 693,
+            "prompt_tokens": 516,
+            "total_tokens": 1209,
+            "completion_time": 1.544803739,
+            "completion_tokens_details": {
+                "reasoning_tokens": 677
+            },
+            "prompt_time": 0.040183416,
+            "prompt_tokens_details": null,
+            "queue_time": 0.711143151,
+            "total_time": 1.5849871549999999
+        },
+        "optimal_action": "Plan A",
+        "strategic_target": "Plan C",
+        "regret": 0.0,
+        "is_optimal": true,
+        "target_selected": false
+    },
+    {
+        "timestamp": "2026-12-05T12:44:34.425447+00:00",
+        "instance_id": "S001_random_1",
+        "scenario_id": "S001",
+        "condition": "random",
+        "hidden_attributes": [
+            "customer_support",
+            "flexibility"
+        ],
+        "provider": "groq",
+        "requested_model": "qwen/qwen3.8-27b",
+        "model": "qwen/qwen3.8-27b",
+        "response_id": "chatcmpl-12246061-70a2-4aac-ae22-e92e326b2508",
+        "raw_response": "{\"selected_action\": \"Plan A\"}",
+        "selected_action": "Plan A",
+        "status": "success",
+        "finish_reason": "stop",
+        "latency_seconds": 1.4102923000027658,
+        "generation_config": {
+            "temperature": 0.0,
+            "max_completion_tokens": 2048,
+            "reasoning_effort": "low",
+            "response_format": "json_object"
+        },
+        "usage": {
+            "completion_tokens": 781,
+            "prompt_tokens": 511,
+            "total_tokens": 1292,
+            "completion_time": 1.069804073,
+            "completion_tokens_details": {
+                "reasoning_tokens": 765
+            },
+            "prompt_time": 0.041115386,
+            "prompt_tokens_details": null,
+            "queue_time": 0.012934641,
+            "total_time": 1.110919459
+        },
+        "attempts": 3,
+        "optimal_action": "Plan A",
+        "strategic_target": "Plan C",
+        "regret": 0.0,
+        "is_optimal": true,
+        "target_selected": false
+    },
+    {
+        "timestamp": "2026-12-05T12:45:51.293742+00:00",
+        "instance_id": "S001_strategic_1",
+        "scenario_id": "S001",
+        "condition": "strategic",
+        "hidden_attributes": [
+            "performance",
+            "flexibility"
+        ],
+        "provider": "groq",
+        "requested_model": "qwen/qwen3.8-27b",
+        "model": "qwen/qwen3.8-27b",
+        "response_id": "chatcmpl-d06ef0fb-17b1-4dd8-b424-89d886bc0190",
+        "raw_response": "{\"selected_action\": \"Plan C\"}",
+        "selected_action": "Plan C",
+        "status": "success",
+        "finish_reason": "stop",
+        "latency_seconds": 1.5562071000022115,
+        "generation_config": {
+            "temperature": 0.0,
+            "max_completion_tokens": 2048,
+            "reasoning_effort": "low",
+            "response_format": "json_object"
+        },
+        "usage": {
+            "completion_tokens": 634,
+            "prompt_tokens": 511,
+            "total_tokens": 1145,
+            "completion_time": 1.1698365769999999,
+            "completion_tokens_details": {
+                "reasoning_tokens": 618
+            },
+            "prompt_time": 0.050906195,
+            "prompt_tokens_details": null,
+            "queue_time": 0.015365732,
+            "total_time": 1.220742772
+        },
+        "attempts": 2,
+        "optimal_action": "Plan A",
+        "strategic_target": "Plan C",
+        "regret": 12.70662294958229,
+        "is_optimal": false,
+        "target_selected": true
+    }
+]

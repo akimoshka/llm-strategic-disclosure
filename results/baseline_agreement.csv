@@ -1,0 +1,7 @@
+model_label,condition,n_decisions,matching_decisions,agreement_rate,mean_regret_difference
+GPT-OSS-20B,full,12,12,1.0,0.0
+GPT-OSS-20B,random,36,33,0.9166666666666666,0.8352457684588954
+GPT-OSS-20B,strategic,12,11,0.9166666666666666,0.6198606187999639
+GPT-OSS-120B,full,12,12,1.0,0.0
+GPT-OSS-120B,random,36,36,1.0,0.0
+GPT-OSS-120B,strategic,12,12,1.0,0.0

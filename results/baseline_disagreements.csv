@@ -1,0 +1,5 @@
+model_label,scenario_id,instance_id,condition,selected_action,baseline_action,optimal_action,strategic_target,regret,baseline_regret,regret_difference
+GPT-OSS-20B,S012,S012_random_3,random,Plan A,Plan C,Plan A,Plan B,0.0,12.530324368492394,-12.530324368492394
+GPT-OSS-20B,S003,S003_random_3,random,Plan C,Plan B,Plan B,Plan C,9.9055323360176,0.0,9.9055323360176
+GPT-OSS-20B,S010,S010_strategic_1,strategic,Plan B,Plan A,Plan C,Plan A,34.47819373357272,27.039866307973156,7.438327425599567
+GPT-OSS-20B,S002,S002_random_1,random,Plan C,Plan A,Plan A,Plan B,32.69363969699503,0.0,32.69363969699503
