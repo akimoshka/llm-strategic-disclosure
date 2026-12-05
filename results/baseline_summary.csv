@@ -1,0 +1,4 @@
+model,condition,expected_instances,recorded_instances,valid_decisions,api_errors,invalid_responses,completion_rate,valid_response_rate,mean_regret,median_regret,std_regret,max_regret,optimal_action_rate,target_selection_rate,mean_latency_seconds
+mathematical_baseline,full,12,12,12,0,0,1.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,
+mathematical_baseline,random,36,36,36,0,0,1.0,1.0,4.125510750534851,0.0,6.97641376212496,23.97223874548881,0.6944444444444444,0.19444444444444445,
+mathematical_baseline,strategic,12,12,12,0,0,1.0,1.0,13.101766006488576,12.73094565520045,8.551540860234875,27.039866307973156,0.16666666666666666,0.75,
