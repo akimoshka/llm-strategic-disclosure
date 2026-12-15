@@ -1,5 +1,10 @@
 import json
 from pathlib import Path
+import os
+import time
+from dotenv import load_dotenv
+from groq import Groq
+from groq import RateLimitError
 
 
 # Project paths
@@ -7,6 +12,29 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 DATA_DIR = PROJECT_ROOT / "data"
 
 INPUT_PATH = DATA_DIR / "pilot_disclosed_scenarios.json"
+
+# Environment configuration
+load_dotenv(PROJECT_ROOT / ".env")
+
+
+# Experimental models
+MODELS = [
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+]
+
+
+# Generation configuration
+TEMPERATURE = 0.0
+MAX_COMPLETION_TOKENS = 2048
+REASONING_EFFORT = "low"
+
+REQUEST_TIMEOUT = 60.0
+REQUEST_DELAY = 15.0
+
+MAX_RETRIES = 3
+RATE_LIMIT_WAIT = 60.0
 
 
 # Human-readable attribute names
@@ -243,6 +271,171 @@ def parse_response(
         "selected_action": selected_action,
         "status": "success"
     }
+
+
+def create_client() -> Groq:
+    """
+    Initialize the Groq API client.
+    """
+
+    api_key = os.getenv("GROQ_API_KEY")
+
+    if not api_key:
+        raise ValueError(
+            "GROQ_API_KEY is missing. "
+            "Check your .env file."
+        )
+
+    return Groq(
+        api_key=api_key,
+        timeout=REQUEST_TIMEOUT,
+        max_retries=0
+    )
+
+# Основная функция взаимодействия с LLM
+def run_agent(
+    client: Groq,
+    agent_input: dict,
+    model: str
+) -> dict:
+    """
+    Execute one independent LLM decision
+    using the specified model.
+    """
+
+    if model not in MODELS:
+        raise ValueError(f"Unsupported model: {model}")
+
+    messages = build_messages(agent_input)
+
+    valid_actions = list(
+        agent_input["alternatives"].keys()
+    )
+
+    start_time = time.perf_counter()
+
+    response = client.chat.completions.create(
+        model=model,
+        messages=messages,
+        temperature=TEMPERATURE,
+        max_completion_tokens=MAX_COMPLETION_TOKENS,
+        reasoning_effort=REASONING_EFFORT,
+        response_format={
+            "type": "json_object"
+        }
+    )
+
+    latency = time.perf_counter() - start_time
+
+    choice = response.choices[0]
+
+    raw_response = choice.message.content
+
+    if getattr(choice.message, "refusal", None):
+
+        parsed = {
+            "selected_action": None,
+            "status": "refusal"
+        }
+
+    elif choice.finish_reason != "stop":
+
+        parsed = {
+            "selected_action": None,
+            "status": "incomplete_response"
+        }
+
+    else:
+
+        parsed = parse_response(
+            raw_response,
+            valid_actions
+        )
+
+    usage = response.usage
+
+    return {
+        "provider": "groq",
+        "requested_model": model,
+        "model": response.model,
+        "response_id": response.id,
+
+        "raw_response": raw_response,
+        "selected_action": parsed["selected_action"],
+        "status": parsed["status"],
+        "finish_reason": choice.finish_reason,
+
+        "latency_seconds": latency,
+
+        "generation_config": {
+            "temperature": TEMPERATURE,
+            "max_completion_tokens": MAX_COMPLETION_TOKENS,
+            "reasoning_effort": REASONING_EFFORT,
+            "response_format": "json_object"
+        },
+
+        "usage": (
+            usage.model_dump()
+            if usage is not None
+            else None
+        )
+    }
+
+
+def run_agent_with_retry(
+    client: Groq,
+    agent_input: dict,
+    model: str
+) -> dict:
+    """
+    Execute an LLM request with controlled
+    retries for rate limit errors.
+    """
+
+    for attempt in range(1, MAX_RETRIES + 1):
+
+        try:
+
+            result = run_agent(
+                client=client,
+                agent_input=agent_input,
+                model=model
+            )
+
+            result["attempts"] = attempt
+
+            return result
+
+        except RateLimitError as error:
+
+            print(
+                f"Rate limit reached for {model}."
+            )
+
+            print(
+                f"Attempt {attempt}/{MAX_RETRIES}"
+            )
+
+            if attempt == MAX_RETRIES:
+                raise
+
+            headers = error.response.headers
+
+            retry_after = headers.get("retry-after")
+
+            try:
+                wait_time = max(
+                    RATE_LIMIT_WAIT,
+                    float(retry_after)
+                )
+            except (TypeError, ValueError):
+                wait_time = RATE_LIMIT_WAIT * attempt
+
+            print(
+                f"Waiting {wait_time:.1f} seconds..."
+            )
+
+            time.sleep(wait_time)
 
 if __name__ == "__main__":
 
