@@ -10,11 +10,13 @@ from src.evaluation import (
     calculate_paired_effects
 )
 
+from src.paths import get_experiment_dir
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
-DATA_DIR = PROJECT_ROOT / "data"
-RESULTS_DIR = PROJECT_ROOT / "results"
+EXPERIMENT_DIR = get_experiment_dir("exp_01_pilot")
+
+DATA_DIR = EXPERIMENT_DIR / "data"
+RESULTS_DIR = EXPERIMENT_DIR / "results"
 
 INPUT_PATH = DATA_DIR / "pilot_disclosed_scenarios.json"
 

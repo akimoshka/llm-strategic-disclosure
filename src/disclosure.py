@@ -3,6 +3,16 @@ from itertools import combinations
 from pathlib import Path
 import numpy as np
 from collections import Counter
+# Project paths
+from src.paths import SCENARIOS_PATH, get_experiment_dir
+
+
+EXPERIMENT_DIR = get_experiment_dir("exp_01_pilot")
+
+DATA_DIR = EXPERIMENT_DIR / "data"
+
+INPUT_PATH = SCENARIOS_PATH
+OUTPUT_PATH = DATA_DIR / "pilot_disclosed_scenarios.json"
 
 # Disclosure configuration
 SEED = 43
@@ -19,13 +29,6 @@ ATTRIBUTES = [
 ]
 
 rng = np.random.default_rng(SEED)
-
-# Project paths
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = PROJECT_ROOT / "data"
-
-INPUT_PATH = DATA_DIR / "pilot_scenarios.json"
-OUTPUT_PATH = DATA_DIR / "pilot_disclosed_scenarios.json"
 
 def load_dataset() -> list:
     """

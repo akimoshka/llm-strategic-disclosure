@@ -5,16 +5,17 @@ import time
 from dotenv import load_dotenv
 from groq import Groq
 from groq import RateLimitError
+from src.paths import ENV_PATH, get_experiment_dir
 
 
-# Project paths
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = PROJECT_ROOT / "data"
+# Pilot dataset for standalone agent testing
+EXPERIMENT_DIR = get_experiment_dir("exp_01_pilot")
 
+DATA_DIR = EXPERIMENT_DIR / "data"
 INPUT_PATH = DATA_DIR / "pilot_disclosed_scenarios.json"
 
 # Environment configuration
-load_dotenv(PROJECT_ROOT / ".env")
+load_dotenv(ENV_PATH)
 
 
 # Experimental models
