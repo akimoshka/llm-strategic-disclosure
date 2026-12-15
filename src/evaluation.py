@@ -4,11 +4,12 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from src.paths import get_experiment_dir
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+EXPERIMENT_DIR = get_experiment_dir("exp_01_pilot")
 
-RESULTS_DIR = PROJECT_ROOT / "results"
-DATA_DIR = PROJECT_ROOT / "data"
+RESULTS_DIR = EXPERIMENT_DIR / "results"
+DATA_DIR = EXPERIMENT_DIR / "data"
 
 RESULTS_PATH = RESULTS_DIR / "pilot_results.json"
 

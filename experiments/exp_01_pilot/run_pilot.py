@@ -14,15 +14,16 @@ from src.agent import (
 )
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+EXPERIMENT_DIR = Path(__file__).resolve().parent
+PROJECT_ROOT = EXPERIMENT_DIR.parents[1]
 
 INPUT_PATH = (
-    PROJECT_ROOT
+    EXPERIMENT_DIR
     / "data"
     / "pilot_disclosed_scenarios.json"
 )
 
-RESULTS_DIR = PROJECT_ROOT / "results"
+RESULTS_DIR = EXPERIMENT_DIR / "results"
 
 EXPERIMENT_SEED = 44
 

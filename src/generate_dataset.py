@@ -1,7 +1,9 @@
 import json
 from pathlib import Path
-
 import numpy as np
+from src.paths import PROJECT_ROOT, DATA_DIR, SCENARIOS_PATH
+
+OUTPUT_PATH = SCENARIOS_PATH
 
 
 # Experimental configuration
@@ -32,11 +34,6 @@ MIN_UTILITY_GAP = 5.0
 # Reproducible random number generator
 rng = np.random.default_rng(SEED)
 
-# Project paths
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = PROJECT_ROOT / "data"
-
-OUTPUT_PATH = DATA_DIR / "pilot_scenarios.json"
 
 # Генерация предпочтений пользователя
 # Для пилота я выбрала alpha = 2, чтобы предпочтения были достаточно разнообразными, но не слишком экстремальными

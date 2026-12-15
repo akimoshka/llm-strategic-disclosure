@@ -21,3 +21,14 @@ __pycache__/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary experiment files
+*.tmp
+
+# Logs
+*.log
