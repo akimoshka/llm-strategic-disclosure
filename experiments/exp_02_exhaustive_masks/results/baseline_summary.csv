@@ -1,0 +1,5 @@
+model,group,n_instances,mean_regret,median_regret,std_regret,max_regret,optimal_action_rate,target_selection_rate,tie_count
+mathematical_baseline,full,12,0.0,0.0,0.0,0.0,1.0,0.0,0
+mathematical_baseline,all_masks,120,4.40507604391606,0.0,7.652906145909399,32.69363969699503,0.6916666666666667,0.175,0
+mathematical_baseline,non_strategic,108,3.438777159185782,0.0,6.9420970636254244,32.69363969699503,0.75,0.1111111111111111,0
+mathematical_baseline,strategic,12,13.101766006488576,12.73094565520045,8.551540860234875,27.039866307973156,0.16666666666666666,0.75,0
