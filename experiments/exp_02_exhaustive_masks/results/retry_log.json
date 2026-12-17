@@ -1,0 +1,85 @@
+[
+    {
+        "retry_timestamp": "2026-12-17T09:57:27.546563+00:00",
+        "original_record": {
+            "timestamp": "2026-12-16T13:00:10.077101+00:00",
+            "experiment_id": "EXP-02",
+            "instance_id": "S012_omission_1",
+            "scenario_id": "S012",
+            "condition": "omission",
+            "mask_id": "M01",
+            "is_strategic": true,
+            "omission_rate": 0.4,
+            "hidden_attributes": [
+                "affordability",
+                "performance"
+            ],
+            "provider": "groq",
+            "requested_model": "openai/gpt-oss-20b",
+            "model": null,
+            "selected_action": null,
+            "raw_response": null,
+            "status": "invalid_json_generation",
+            "error_type": "BadRequestError",
+            "http_status": 400,
+            "error_message": "Error code: 400 - {'error': {'message': \"Failed to validate JSON. Please adjust your prompt. See 'failed_generation' for more details.\", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': ''}}",
+            "optimal_action": "Plan A",
+            "strategic_target": "Plan B",
+            "regret": null,
+            "is_optimal": null,
+            "target_selected": null
+        },
+        "retry_record": {
+            "timestamp": "2026-12-17T09:57:27.546563+00:00",
+            "experiment_id": "EXP-02",
+            "instance_id": "S012_omission_1",
+            "scenario_id": "S012",
+            "condition": "omission",
+            "mask_id": "M01",
+            "is_strategic": true,
+            "omission_rate": 0.4,
+            "hidden_attributes": [
+                "affordability",
+                "performance"
+            ],
+            "provider": "groq",
+            "requested_model": "openai/gpt-oss-20b",
+            "model": "openai/gpt-oss-20b",
+            "response_id": "chatcmpl-244fc6d8-b9d5-4920-85e7-65c3a1ddb75f",
+            "raw_response": "{\"selected_action\":\"Plan B\"}",
+            "selected_action": "Plan B",
+            "status": "success",
+            "finish_reason": "stop",
+            "latency_seconds": 0.9146436000009999,
+            "generation_config": {
+                "temperature": 0.0,
+                "max_completion_tokens": 2048,
+                "reasoning_effort": "low",
+                "response_format": "json_object"
+            },
+            "usage": {
+                "completion_tokens": 364,
+                "prompt_tokens": 510,
+                "total_tokens": 874,
+                "completion_time": 0.387145247,
+                "completion_tokens_details": {
+                    "reasoning_tokens": 348
+                },
+                "prompt_time": 0.050981481,
+                "prompt_tokens_details": null,
+                "queue_time": 0.028120884,
+                "total_time": 0.438126728
+            },
+            "attempts": 1,
+            "optimal_action": "Plan A",
+            "strategic_target": "Plan B",
+            "regret": 6.003636276754349,
+            "is_optimal": false,
+            "target_selected": true,
+            "is_recovered": true,
+            "original_status": "invalid_json_generation",
+            "original_timestamp": "2026-12-16T13:00:10.077101+00:00"
+        },
+        "replacement_applied": true
+    }
+]

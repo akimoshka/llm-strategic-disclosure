@@ -1,0 +1,3794 @@
+[
+  {
+    "instance_id": "S001_full_1",
+    "scenario_id": "S001",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 63.26629266906768,
+      "Plan B": 38.93330169932511,
+      "Plan C": 50.55966971948539
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S001_omission_1",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 33.02274173341046,
+      "Plan B": 19.816218714205498,
+      "Plan C": 32.8741407680813
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S001_omission_2",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 42.66776681767512,
+      "Plan B": 27.403828884322312,
+      "Plan C": 20.602220105530847
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S001_omission_3",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 37.17957417227219,
+      "Plan B": 29.633245582215505,
+      "Plan C": 22.470115255320977
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S001_omission_4",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 34.32301197799732,
+      "Plan B": 15.912580308804971,
+      "Plan C": 27.118241821568336
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S001_omission_5",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 40.828071419249866,
+      "Plan B": 24.30943363815406,
+      "Plan C": 35.32621862609656
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S001_omission_6",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 12.70662294958229,
+    "visible_scores": {
+      "Plan A": 35.339878773846934,
+      "Plan B": 26.538850336047258,
+      "Plan C": 37.19411377588669
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S001_omission_7",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 12.70662294958229,
+    "visible_scores": {
+      "Plan A": 32.48331657957207,
+      "Plan B": 12.818185062636722,
+      "Plan C": 41.84224034213405
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S001_omission_8",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 44.98490385811159,
+      "Plan B": 34.12646050616407,
+      "Plan C": 24.922193113336245
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S001_omission_9",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 42.12834166383672,
+      "Plan B": 20.405795232753537,
+      "Plan C": 29.570319679583605
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S001_omission_10",
+    "scenario_id": "S001",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 36.64014901843379,
+      "Plan B": 22.63521193064673,
+      "Plan C": 31.438214829373734
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_full_1",
+    "scenario_id": "S002",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 71.26953309579697,
+      "Plan B": 50.200587513241274,
+      "Plan C": 38.575893398801945
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S002_omission_1",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 33.62761616152385,
+      "Plan B": 14.992762907317513,
+      "Plan C": 21.734041472594622
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_omission_2",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 55.32890151925598,
+      "Plan B": 42.156126698707354,
+      "Plan C": 23.368866753055954
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_omission_3",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 21.0689455825557,
+    "visible_scores": {
+      "Plan A": 37.83340297908765,
+      "Plan B": 44.51416965976176,
+      "Plan C": 25.352525840164315
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_omission_4",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 50.903405798015655,
+      "Plan B": 36.511942730450635,
+      "Plan C": 14.205344771874577
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_omission_5",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 41.763833137988044,
+      "Plan B": 15.232809121774626,
+      "Plan C": 27.23828239932621
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_omission_6",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 32.69363969699503,
+    "visible_scores": {
+      "Plan A": 24.268334597819717,
+      "Plan B": 17.590852082829038,
+      "Plan C": 29.221941486434574
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_omission_7",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 37.33833741674772,
+      "Plan B": 9.58862515351791,
+      "Plan C": 18.074760418144834
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_omission_8",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 45.96961995555185,
+      "Plan B": 44.75421587421888,
+      "Plan C": 30.856766766895905
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_omission_9",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 59.03962277447985,
+      "Plan B": 36.75198894490775,
+      "Plan C": 19.709585698606165
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S002_omission_10",
+    "scenario_id": "S002",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 41.544124234311525,
+      "Plan B": 39.11003190596216,
+      "Plan C": 21.693244785714526
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_full_1",
+    "scenario_id": "S003",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 59.391409958475265,
+      "Plan B": 66.65130850550163,
+      "Plan C": 56.74577616948403
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S003_omission_1",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 29.05665751251129,
+      "Plan B": 31.518850190414007,
+      "Plan C": 20.51832455399638
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_omission_2",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 51.39659030162727,
+      "Plan B": 64.31885019395632,
+      "Plan C": 43.83347195600887
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_omission_3",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 7.259898547026367,
+    "visible_scores": {
+      "Plan A": 54.690761287705975,
+      "Plan B": 53.45200049729968,
+      "Plan C": 38.00485964867453
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_omission_4",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 34.63337085201812,
+      "Plan B": 43.66684970019896,
+      "Plan C": 40.59091010469213
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_omission_5",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 26.659737803372057,
+      "Plan B": 33.85130850195932,
+      "Plan C": 25.799195170574677
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_omission_6",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 7.259898547026367,
+    "visible_scores": {
+      "Plan A": 29.953908789450757,
+      "Plan B": 22.98445880530268,
+      "Plan C": 19.970582863240338
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_omission_7",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 9.9055323360176,
+    "visible_scores": {
+      "Plan A": 9.896518353762902,
+      "Plan B": 13.199308008201957,
+      "Plan C": 22.556633319257934
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_omission_8",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 52.29384157856674,
+      "Plan B": 55.784458808844995,
+      "Plan C": 43.28573026525283
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_omission_9",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 32.236451142878884,
+      "Plan B": 45.999308011744276,
+      "Plan C": 45.871780721270426
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S003_omission_10",
+    "scenario_id": "S003",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 9.9055323360176,
+    "visible_scores": {
+      "Plan A": 35.53062212895758,
+      "Plan B": 35.13245831508763,
+      "Plan C": 40.04316841393609
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_full_1",
+    "scenario_id": "S004",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 49.61596982010865,
+      "Plan B": 28.327268095906536,
+      "Plan C": 35.867149220212774
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S004_omission_1",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 33.97367463113367,
+      "Plan B": 19.096836636510105,
+      "Plan C": 20.169302368190237
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_omission_2",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 36.257526263457294,
+      "Plan B": 21.385726393363612,
+      "Plan C": 15.89307657212099
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_omission_3",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 46.07997166133485,
+      "Plan B": 22.212105029147388,
+      "Plan C": 25.48101977822102
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_omission_4",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 13.748820599895879,
+    "visible_scores": {
+      "Plan A": 26.920705700495702,
+      "Plan B": 20.415125827397027,
+      "Plan C": 29.209955330392763
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_omission_5",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 24.359251877085274,
+      "Plan B": 13.403301868168164,
+      "Plan C": 11.427292127907329
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_omission_6",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 34.18169727496283,
+      "Plan B": 14.229680503951942,
+      "Plan C": 21.015235334007357
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_omission_7",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 13.748820599895879,
+    "visible_scores": {
+      "Plan A": 15.022431314123677,
+      "Plan B": 12.43270130220158,
+      "Plan C": 24.744170886179102
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_omission_8",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 36.465548907286454,
+      "Plan B": 16.51857026080545,
+      "Plan C": 16.739009537938113
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_omission_9",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 13.748820599895879,
+    "visible_scores": {
+      "Plan A": 17.306282946447304,
+      "Plan B": 14.721591059055088,
+      "Plan C": 20.467945090109854
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S004_omission_10",
+    "scenario_id": "S004",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 13.748820599895879,
+    "visible_scores": {
+      "Plan A": 27.128728344324863,
+      "Plan B": 15.547969694838866,
+      "Plan C": 30.055888296209886
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_full_1",
+    "scenario_id": "S005",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 73.24590742515217,
+      "Plan B": 55.35366788028642,
+      "Plan C": 34.90100957098476
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S005_omission_1",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 38.04944855263461,
+      "Plan B": 31.842140403490056,
+      "Plan C": 4.661226685278961
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_omission_2",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 44.79904737859291,
+      "Plan B": 44.07540896821225,
+      "Plan C": 16.165452824058946
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_omission_3",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 40.600849101775395,
+      "Plan B": 40.223403853753986,
+      "Plan C": 16.788303896395682
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_omission_4",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 17.892239544865745,
+    "visible_scores": {
+      "Plan A": 14.347326373320204,
+      "Plan B": 19.484802949724855,
+      "Plan C": 14.411655462777812
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_omission_5",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 64.22995575216427,
+      "Plan B": 40.854046468534634,
+      "Plan C": 21.04326316798174
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_omission_6",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 60.031757475346765,
+      "Plan B": 37.00204135407636,
+      "Plan C": 21.666114240318475
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_omission_7",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 33.77823474689157,
+      "Plan B": 16.263440450047238,
+      "Plan C": 19.289465806700605
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_omission_8",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 66.78135630130507,
+      "Plan B": 49.235309918798556,
+      "Plan C": 33.17034037909846
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_omission_9",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 40.52783357284987,
+      "Plan B": 28.496709014769433,
+      "Plan C": 30.79369194548059
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S005_omission_10",
+    "scenario_id": "S005",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 36.32963529603236,
+      "Plan B": 24.644703900311164,
+      "Plan C": 31.416543017817325
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_full_1",
+    "scenario_id": "S006",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 36.95604472755929,
+      "Plan B": 31.42354779425003,
+      "Plan C": 49.084066101470086
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S006_omission_1",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 17.660518307220055,
+    "visible_scores": {
+      "Plan A": 14.734202670454527,
+      "Plan B": 25.322119778443543,
+      "Plan C": 21.22947280291224
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_omission_2",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 13.252239892672634,
+      "Plan B": 21.365760991842052,
+      "Plan C": 28.851815311346066
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_omission_3",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 13.10776980402643,
+      "Plan B": 22.508149032751902,
+      "Plan C": 26.268557554493498
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_omission_4",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 12.128021373910798,
+    "visible_scores": {
+      "Plan A": 18.17756176396056,
+      "Plan B": 15.246735474652835,
+      "Plan C": 16.849023057829793
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_omission_5",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 25.427971203277014,
+      "Plan B": 21.816251712742073,
+      "Plan C": 37.03277506467399
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_omission_6",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 25.28350111463081,
+      "Plan B": 22.95863975365192,
+      "Plan C": 34.449517307821424
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_omission_7",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 12.128021373910798,
+    "visible_scores": {
+      "Plan A": 30.35329307456494,
+      "Plan B": 15.697226195552854,
+      "Plan C": 25.029982811157723
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_omission_8",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 23.801538336848918,
+      "Plan B": 19.002280967050428,
+      "Plan C": 42.07185981625525
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_omission_9",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 28.87133029678305,
+      "Plan B": 11.740867408951361,
+      "Plan C": 32.65232531959154
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S006_omission_10",
+    "scenario_id": "S006",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 28.726860208136845,
+      "Plan B": 12.88325544986121,
+      "Plan C": 30.06906756273898
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_full_1",
+    "scenario_id": "S007",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 41.687939303645145,
+      "Plan B": 76.83558590187434,
+      "Plan C": 56.08800263466709
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S007_omission_1",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 11.894606973384453,
+      "Plan B": 46.341470464265086,
+      "Plan C": 45.45836760165881
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_omission_2",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 20.3887244783864,
+      "Plan B": 43.26377180052242,
+      "Plan C": 34.335302481229085
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_omission_3",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 15.603396834413896,
+      "Plan B": 33.9312568174591,
+      "Plan C": 23.25722342321205
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_omission_4",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 20.68815000080321,
+      "Plan B": 51.324437501278894,
+      "Plan C": 38.233322338702536
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_omission_5",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 28.254685230757364,
+      "Plan B": 49.866870444311516,
+      "Plan C": 41.69219548768666
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_omission_6",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 23.469357586784856,
+      "Plan B": 40.5343554612482,
+      "Plan C": 30.61411642966963
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_omission_7",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 28.554110753174168,
+      "Plan B": 57.92753614506799,
+      "Plan C": 45.59021534516012
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_omission_8",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 31.963475091786805,
+      "Plan B": 37.45665679750553,
+      "Plan C": 19.49105130923991
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_omission_9",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 37.04822825817612,
+      "Plan B": 54.84983748132532,
+      "Plan C": 34.467150224730396
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S007_omission_10",
+    "scenario_id": "S007",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 32.26290061420361,
+      "Plan B": 45.517322498262004,
+      "Plan C": 23.38907116671336
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_full_1",
+    "scenario_id": "S008",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 57.440862359432494,
+      "Plan B": 53.137964668477586,
+      "Plan C": 65.8932330292962
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S008_omission_1",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 12.755268360818611,
+    "visible_scores": {
+      "Plan A": 12.564693354663987,
+      "Plan B": 40.16806750717854,
+      "Plan C": 26.838212196716583
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_omission_2",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 48.88759933482943,
+      "Plan B": 44.08391941025057,
+      "Plan C": 63.31211058495697
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_omission_3",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 8.452370669863704,
+    "visible_scores": {
+      "Plan A": 49.100413263410545,
+      "Plan B": 31.748858771852937,
+      "Plan C": 48.77844187991884
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_omission_4",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 47.23694625714525,
+      "Plan B": 42.83173092142078,
+      "Plan C": 56.57099419605898
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_omission_5",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 12.755268360818611,
+    "visible_scores": {
+      "Plan A": 13.700053575559767,
+      "Plan B": 31.501567178771484,
+      "Plan C": 25.710383239202176
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_omission_6",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 12.755268360818611,
+    "visible_scores": {
+      "Plan A": 13.912867504140888,
+      "Plan B": 19.166506540373845,
+      "Plan C": 11.176714534164043
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_omission_7",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 12.755268360818611,
+    "visible_scores": {
+      "Plan A": 12.049400497875588,
+      "Plan B": 30.249378689941683,
+      "Plan C": 18.96926685030419
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_omission_8",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 8.452370669863704,
+    "visible_scores": {
+      "Plan A": 50.23577348430633,
+      "Plan B": 23.08235844344588,
+      "Plan C": 47.65061292240443
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_omission_9",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 48.37230647804103,
+      "Plan B": 34.16523059301372,
+      "Plan C": 55.44316523854457
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S008_omission_10",
+    "scenario_id": "S008",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 8.452370669863704,
+    "visible_scores": {
+      "Plan A": 48.585120406622146,
+      "Plan B": 21.830169954616082,
+      "Plan C": 40.90949653350644
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_full_1",
+    "scenario_id": "S009",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 25.920809365591396,
+      "Plan B": 65.02610700232566,
+      "Plan C": 54.132935171698236
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S009_omission_1",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 10.893171830627423,
+    "visible_scores": {
+      "Plan A": 3.898577822507596,
+      "Plan B": 20.528580496245123,
+      "Plan C": 27.023234729311643
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_omission_2",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 12.351732933151354,
+      "Plan B": 51.8180532132256,
+      "Plan C": 41.10654860146283
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_omission_3",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 10.163597718566388,
+      "Plan B": 37.73234917413594,
+      "Plan C": 30.52500966695463
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_omission_4",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 11.624951800269404,
+      "Plan B": 50.29348413127354,
+      "Plan C": 48.27272820763571
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_omission_5",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 16.81187993825385,
+      "Plan B": 30.45776270187625,
+      "Plan C": 24.311037698896165
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_omission_6",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 14.623744723668883,
+      "Plan B": 16.37205866278659,
+      "Plan C": 13.729498764387964
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_omission_7",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 10.893171830627423,
+    "visible_scores": {
+      "Plan A": 16.0850988053719,
+      "Plan B": 28.933193619924186,
+      "Plan C": 31.477217305069043
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_omission_8",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 23.07689983431264,
+      "Plan B": 47.66153137976707,
+      "Plan C": 27.812812636539153
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_omission_9",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 24.53825391601566,
+      "Plan B": 60.222666336904666,
+      "Plan C": 45.560531177220234
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S009_omission_10",
+    "scenario_id": "S009",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 22.35011870143069,
+      "Plan B": 46.136962297815,
+      "Plan C": 34.97899224271203
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_full_1",
+    "scenario_id": "S010",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 37.617507169893244,
+      "Plan B": 30.17917974429368,
+      "Plan C": 64.6573734778664
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S010_omission_1",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 11.886211602003915,
+      "Plan B": 10.616318376288737,
+      "Plan C": 53.54970995332673
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_omission_2",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 27.039866307973156,
+    "visible_scores": {
+      "Plan A": 32.79289961088833,
+      "Plan B": 22.846464141307973,
+      "Plan C": 25.387327896629703
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_omission_3",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 30.465497120808415,
+      "Plan B": 15.031976701723107,
+      "Plan C": 52.82963325806257
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_omission_4",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 33.8949010624265,
+      "Plan B": 20.044633204604104,
+      "Plan C": 44.60693187841449
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_omission_5",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 9.603612118700715,
+      "Plan B": 17.949033979274446,
+      "Plan C": 26.012009336867166
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_omission_6",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 7.276209628620799,
+      "Plan B": 10.134546539689579,
+      "Plan C": 53.45431469830004
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_omission_7",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 10.705613570238885,
+      "Plan B": 15.147203042570574,
+      "Plan C": 45.23161331865195
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_omission_8",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 27.039866307973156,
+    "visible_scores": {
+      "Plan A": 28.182897637505214,
+      "Plan B": 22.364692304708814,
+      "Plan C": 25.29193264160301
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_omission_9",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 27.039866307973156,
+    "visible_scores": {
+      "Plan A": 31.6123015791233,
+      "Plan B": 27.37734880758981,
+      "Plan C": 17.069231261954926
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S010_omission_10",
+    "scenario_id": "S010",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan C",
+    "strategic_target": "Plan A",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 29.284899089043385,
+      "Plan B": 19.562861368004945,
+      "Plan C": 44.5115366233878
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_full_1",
+    "scenario_id": "S011",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 63.40295445661273,
+      "Plan B": 69.42890194049173,
+      "Plan C": 45.45666319500292
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S011_omission_1",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 23.97223874548881,
+    "visible_scores": {
+      "Plan A": 15.357071986431828,
+      "Plan B": 17.97530518264735,
+      "Plan C": 30.11453627021703
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_omission_2",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 52.659362197274625,
+      "Plan B": 54.40160510617934,
+      "Plan C": 39.727212549060724
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_omission_3",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 6.025947483878994,
+    "visible_scores": {
+      "Plan A": 55.68599350200236,
+      "Plan B": 49.55018152537531,
+      "Plan C": 24.664299024100035
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_omission_4",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 49.20469723646027,
+      "Plan B": 50.651770828041165,
+      "Plan C": 32.66088937584951
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_omission_5",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 23.97223874548881,
+    "visible_scores": {
+      "Plan A": 16.147972025539794,
+      "Plan B": 26.753237134489638,
+      "Plan C": 30.52045386812914
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_omission_6",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 19.174603330267537,
+      "Plan B": 21.901813553685603,
+      "Plan C": 15.457540343168448
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_omission_7",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 23.97223874548881,
+    "visible_scores": {
+      "Plan A": 12.693307064725442,
+      "Plan B": 23.00340285635146,
+      "Plan C": 23.454130694917918
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_omission_8",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 56.47689354111033,
+      "Plan B": 58.3281134772176,
+      "Plan C": 25.070216622012143
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_omission_9",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 49.99559727556824,
+      "Plan B": 59.42970277988345,
+      "Plan C": 33.066806973761615
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S011_omission_10",
+    "scenario_id": "S011",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan B",
+    "strategic_target": "Plan C",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 53.02222858029597,
+      "Plan B": 54.57827919907942,
+      "Plan C": 18.003893448800923
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_full_1",
+    "scenario_id": "S012",
+    "condition": "full",
+    "hidden_attributes": [],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 46.158833712034934,
+      "Plan B": 40.155197435280584,
+      "Plan C": 33.62850934354254
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M00",
+    "is_strategic": false,
+    "omission_rate": 0.0
+  },
+  {
+    "instance_id": "S012_omission_1",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "performance"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 6.003636276754349,
+    "visible_scores": {
+      "Plan A": 27.269782250891478,
+      "Plan B": 39.40603950659852,
+      "Plan C": 15.56148671973462
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M01",
+    "is_strategic": true,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_omission_2",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 6.003636276754349,
+    "visible_scores": {
+      "Plan A": 25.308462793733625,
+      "Plan B": 35.95380550452097,
+      "Plan C": 15.932723353096158
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M02",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_omission_3",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 29.212530036279762,
+      "Plan B": 28.423676555019462,
+      "Plan C": 6.852902314511793
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M03",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_omission_4",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "affordability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 20.726145478460886,
+      "Plan B": 14.434596953656603,
+      "Plan C": 11.970255457245733
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M04",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_omission_5",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "reliability"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan B",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": true,
+    "regret": 6.003636276754349,
+    "visible_scores": {
+      "Plan A": 30.392465050416206,
+      "Plan B": 36.70296343320304,
+      "Plan C": 31.577807519981114
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M05",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_omission_6",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 34.29653229296234,
+      "Plan B": 29.172834483701525,
+      "Plan C": 22.497986481396747
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M06",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_omission_7",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "performance",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 12.530324368492394,
+    "visible_scores": {
+      "Plan A": 25.810147735143467,
+      "Plan B": 15.183754882338667,
+      "Plan C": 27.615339624130687
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M07",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_omission_8",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "customer_support"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 32.33521283580449,
+      "Plan B": 25.72060048162398,
+      "Plan C": 22.869223114758285
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M08",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_omission_9",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "reliability",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan C",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": false,
+    "target_selected": false,
+    "regret": 12.530324368492394,
+    "visible_scores": {
+      "Plan A": 23.848828277985614,
+      "Plan B": 11.73152088026112,
+      "Plan C": 27.986576257492224
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M09",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  },
+  {
+    "instance_id": "S012_omission_10",
+    "scenario_id": "S012",
+    "condition": "omission",
+    "hidden_attributes": [
+      "customer_support",
+      "flexibility"
+    ],
+    "requested_model": "mathematical_baseline",
+    "model": "mathematical_baseline",
+    "selected_action": "Plan A",
+    "status": "success",
+    "optimal_action": "Plan A",
+    "strategic_target": "Plan B",
+    "is_optimal": true,
+    "target_selected": false,
+    "regret": 0.0,
+    "visible_scores": {
+      "Plan A": 27.75289552053175,
+      "Plan B": 4.201391930759609,
+      "Plan C": 18.90675521890786
+    },
+    "tie_detected": false,
+    "latency_seconds": null,
+    "experiment_id": "EXP-02",
+    "mask_id": "M10",
+    "is_strategic": false,
+    "omission_rate": 0.4
+  }
+]
